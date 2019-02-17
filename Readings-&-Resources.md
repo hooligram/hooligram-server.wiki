@@ -1,2 +1,3 @@
 - [The twelve-factor methodology](https://12factor.net/)
 - [Handling 1 Million Requests per Minute with Go](http://marcio.io/2015/07/handling-1-million-requests-per-minute-with-golang/)
+- [Excellent Open Source Go Projects](http://herman.asia/open-source-go-projects-to-learn-from)
